@@ -187,27 +187,6 @@ UPCOMING_EVENTS = [
         "date_utc": "2026-12-04 13:30:00",
         "forecast": 92.0,
         "previous": 165.0
-    },
-
-    {
-        "title": "Unemployment Rate",
-        "date_utc": "2026-12-04 13:30:00",
-        "forecast": 4.1,
-        "previous": 4.1
-    },
-
-    {
-        "title": "Average Hourly Earnings (MoM)",
-        "date_utc": "2026-12-04 13:30:00",
-        "forecast": 0.3,
-        "previous": 0.4
-    },
-
-    {
-        "title": "Average Hourly Earnings (YoY)",
-        "date_utc": "2026-12-04 13:30:00",
-        "forecast": 3.0,
-        "previous": 3.1
     }
 
 ]
