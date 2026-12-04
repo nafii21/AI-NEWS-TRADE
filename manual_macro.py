@@ -40,5 +40,5 @@ MANUAL_DASHBOARD = {
 # ====================================================
 
 UPCOMING_EVENTS = [
-    {"title": "Nonfarm Payrolls (NFP)", "date_utc": "2026-12-04 13:30:00", "forecast": 92.0, "previous": 165.0},
+    {"title": "Nonfarm Payrolls (NFP)", "date_utc": "2026-12-04 13:30:00", "forecast": 92.0, "previous": 165.0}
 ]
